@@ -1,4 +1,4 @@
-﻿// Лабораторна робота № 5.2 
+// Лабораторна робота № 5.2 
 
 #include <iostream> 
 #include <iomanip> 
@@ -51,13 +51,13 @@ void S(const double x, const double eps, int& n, double& s)
     s = a;
     do {
         n++;
-        a *= -(x - 1);
+        A(x, n, a);
         s += a / (n + 1);
     } while (abs(a / (n + 1)) >= eps);
 }
 
 void A(const double x, const int n, double& a)
 {
-    double R = a / (n + 1);       // вираз залежить від умови завдання варіанту 
+    double R = -(x - 1);       // вираз залежить від умови завдання варіанту 
     a *= R;
 }
